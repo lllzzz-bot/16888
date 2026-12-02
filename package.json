@@ -1,0 +1,19 @@
+{
+  "name": "xhs-qr-field-shortcut",
+  "version": "0.1.0",
+  "private": true,
+  "description": "飞书多维表格字段捷径：把标题/正文/图片写成小红书扫码发布二维码",
+  "main": "index.js",
+  "scripts": {
+    "dev": "block-basekit-cli dev:field",
+    "build": "block-basekit-cli build:field",
+    "pack": "block-basekit-cli pack:field",
+    "upload": "block-basekit-cli upload"
+  },
+  "dependencies": {
+    "@lark-opdev/block-basekit-server-api": "^1.0.6"
+  },
+  "devDependencies": {
+    "@lark-opdev/block-basekit-cli": "^1.0.5"
+  }
+}
