@@ -1,4 +1,4 @@
-# 流量蜂红薯扫码发布 · 飞书字段捷径（FaaS）
+# 红薯扫码发布 · 飞书字段捷径（FaaS）
 
 在多维表格里填「标题 / 正文 / 图片或视频 / 标签」，一键生成小红书扫码发布二维码。
 
@@ -55,7 +55,7 @@ npm run pack     # 打包，产物在 output/output_*.zip
 
 1. 把本仓库设为公开；
 2. 打开 <https://feishu.feishu.cn/share/base/form/shrcnwTXnFVAbMPOSeaOFwIAnbf>；
-3. 插件名称「流量蜂扫码发布」、服务地址填 `https://lizhi1688.bond`、App ID `cli_ab9adf401538dce1`，附上本仓库地址；
+3. 插件名称「扫码发布」、服务地址填 `https://lizhi1688.bond`、App ID `cli_ab9adf401538dce1`，附上本仓库地址；
 4. 审核通过后，在多维表格「添加字段 → 字段捷径」里搜索安装。
 
 ## 服务端
